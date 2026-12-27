@@ -91,3 +91,5 @@ __pycache__/
 # Lint tool cache
 .ruff_cache/
 docker-compose.override.yml
+/src/common/service/service_descriptor.cpp
+README-Upgrade-Post-Deploy DB Steps.md
